@@ -1,0 +1,38 @@
+{
+  "source_repo": "pivoarch/fantasy-football-bridge",
+  "run_id": "47542008830",
+  "sha": "19f4d56cb3bae92f05261bdcb5fb207e7f40ddbe",
+  "variant": "full",
+  "files": {
+    "fantasy_ai_rowdy.json": {
+      "generated_at": "2026-12-05T16:26:31.768409+00:00",
+      "bytes": 25623,
+      "sha256": "cf5596b1f7aec97fb061f9e6da4527a51bbacc07bb1c6edd2f302f6d90d5a14b"
+    },
+    "fantasy_ai_rowdy_pool.json": {
+      "generated_at": "2026-12-05T16:26:31.768409+00:00",
+      "bytes": 38075,
+      "sha256": "2c1c59a70509484a64a5360984944eb5d22694547bb572622b60aa4e735cdb98"
+    },
+    "fantasy_ai_shangri_la.json": {
+      "generated_at": "2026-12-05T16:26:31.768409+00:00",
+      "bytes": 27981,
+      "sha256": "13d7af87724c86dcf70ab7a55e148367e5a059b50d87301faeb01eabb8eb635b"
+    },
+    "fantasy_ai_shangri_la_pool.json": {
+      "generated_at": "2026-12-05T16:26:31.768409+00:00",
+      "bytes": 44788,
+      "sha256": "93481419abb69f914b7f17847613885ed7991c0094f2ede6efed01a3c3dc21e6"
+    },
+    "fantasy_ai_sleeper.json": {
+      "generated_at": "2026-12-05T16:26:31.768409+00:00",
+      "bytes": 33349,
+      "sha256": "17d4d617a87deb1a433a40f53b8b395af91761175d181fa21a7b449969e7c949"
+    },
+    "fantasy_ai_sleeper_pool.json": {
+      "generated_at": "2026-12-05T16:26:31.768409+00:00",
+      "bytes": 53125,
+      "sha256": "9b7d5b103bcfde899461eda113e03784db454f6aee628932be5ea005b21cdc1a"
+    }
+  }
+}
